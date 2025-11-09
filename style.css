@@ -1,0 +1,580 @@
+*{
+    margin : 0%;
+    padding : 0%;
+    box-sizing : border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+
+html,body{
+    height : 100%;
+    width : 100%;
+}
+
+
+
+
+#main{
+    height: 100%;
+    width: 100%;
+}
+
+
+
+
+
+#header{
+    height: 13%;
+    width: 100%;
+    background-color: white;
+    position: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+
+
+
+#logo{
+    margin-left: 20px;
+    margin-right: -200px;
+}
+
+
+
+
+.texts{
+    color: rgb(1, 1, 102);
+    display: flex;
+    font-weight: bold;
+}
+
+
+.texts:hover{
+    color: red;
+}
+
+
+
+
+
+#contact{
+    font-weight: 10;
+    font-weight: lighter;
+    opacity: 0.5;
+}
+
+
+
+
+
+.icon{
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    border-radius: 50%;
+}
+
+
+
+.icon:hover{
+    background-color: lightblue;
+}
+
+
+
+
+
+#login{
+    display: flex;
+    padding: 10px;
+    border-radius: 50px;
+}
+
+
+#login:hover{
+    background-color: lightblue;
+}
+
+
+
+
+
+#try{
+    color: white;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 10px;
+    background-color: rgb(17, 157, 17);
+}
+
+
+#try:hover{
+    background-color: rgb(9, 109, 9);
+}
+
+
+
+
+
+
+
+#fakeheader{
+    height: 13%;
+    width: 100%;
+}
+
+
+
+
+
+
+
+#page1{
+    height: 87%;                   /* as we fixed our header position now the page 1 is using 80% height from the top , so we change it to 100% sithat the page 1 will use all the height of main.*/
+    width: 100%;
+}
+
+
+
+
+#strip{
+    width: 100%;
+    height: 8%;
+    background-color: rgb(2, 2, 98);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+
+
+#strip u{
+    margin-left: 15px;
+    font-weight: lighter;
+    opacity: 0.7;
+}
+
+
+#strip u:hover{
+    opacity: 1;
+}
+
+
+
+
+
+
+
+#content{
+    width: 100%;
+    height: 76%;
+    background-color: rgb(52, 197, 52);
+    display: flex;
+}
+
+
+
+
+#box1{
+    width: 50%;
+    height: 100%;
+    background-color: white;
+    padding: 30px;
+}
+
+
+
+
+
+#box1 h1{
+    margin: 10px;
+    margin-top: 20px;
+    font-weight: 600px;
+    color: rgb(2, 2, 85);
+    font-size: 50px;
+}
+
+
+
+#box1 p{
+    font-size: x-large;
+    margin: 10px;
+    margin-top: 25px;
+
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+#btns{
+    display: flex;
+    margin-top: 20px;
+}
+
+
+
+
+
+#btn1{
+    width: 23%;
+    padding: 10px 20px;
+    color: white;
+    background-color: rgb(89, 213, 255);
+    margin: 10px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+
+#btn1:hover{
+    background-color: darkblue;
+}
+
+
+
+#btn2{
+    width: 23%;
+    padding: 10px 20px;
+    color: rgb(89, 213, 255);
+    border: 1px solid rgb(89, 213, 255);
+    margin: 10px;
+    text-align: center;
+    border-radius: 10px;
+    margin-left: 20px;
+}
+
+
+
+#btn2:hover{
+    background-color: rgb(18, 100, 127);
+    color: darkblue;
+    border-color: darkblue;
+}
+
+
+
+
+
+
+#box2{
+    width: 50%;
+    height: 100%;
+    background-color: white;
+}
+
+
+
+#box2 img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+
+
+
+
+
+#bottom{
+    width: 100%;
+    height: 16%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgb(2, 2, 107);
+}
+
+
+
+#bottom h1{
+    font-weight: 500;
+}
+
+
+
+
+
+
+
+
+
+
+
+#page2{
+    height: 100%;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+
+
+
+
+#page2 img{
+    z-index: 1;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+
+
+
+
+
+.card{
+    z-index: 2;
+    height: 65%;
+    width: 25%;
+    border-radius: 20px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+
+
+
+
+
+#card1{
+    background-color: rgb(122, 122, 27);
+}
+
+
+
+#upperpart{
+    width: 100%;
+    height: 35%;
+    background-image: url('https://wp.sfdcdigital.com/en-in/wp-content/uploads/sites/21/2023/03/pb-hp-product-smb_icon-1.jpg?resize=768,433');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 20px 20px 0 0;
+}
+
+
+#upperpart:hover{
+    /* transform: translateY(-5px); */
+    box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+
+
+
+
+
+#card1 h1{
+    margin-left: 30px;
+    margin-top: 50px;
+    font-weight: lighter;
+    font-size: x-large;
+    color: rgb(0, 0, 60);
+    width: 145px;
+}
+
+
+
+#card1 h1:hover{
+    color: lightblue;
+}
+
+
+
+ 
+
+#card1 p{
+    margin-left: 30px;
+    margin-top: 10px;
+}
+
+
+
+#card1 h4{
+    margin-left: 30px;
+    margin-top: 90px;
+    color: rgb(2, 2, 100);
+    width: 93px;
+    text-decoration: underline;
+}
+
+
+#card1 h4:hover{
+    color: black;
+    text-decoration: none;
+}
+
+
+
+
+
+
+
+
+#card2{
+    background-color: rgb(174, 79, 79);
+}
+
+
+
+
+#upperpart2{
+    width: 100%;
+    height: 35%;
+    background-image: url('https://wp.sfdcdigital.com/en-in/wp-content/uploads/sites/21/2023/03/pb-hp-product-smb_icon-3.jpg?resize=768,433');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 20px 20px 0 0;
+}
+
+
+
+#upperpart2:hover{
+    /* transform: translateY(-5px); */
+    box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+
+
+
+
+
+
+
+#card2 h1{
+    margin-left: 30px;
+    margin-top: 50px;
+    font-weight: lighter;
+    font-size: x-large;
+    color: rgb(1, 1, 58);
+    width: 145px;
+}
+
+
+#card2 h1:hover{
+    color: lightblue;
+}
+
+
+
+
+
+#card2 p{
+    margin-left: 30px;
+    margin-top: 10px;
+}
+
+
+
+#card2 h4{
+    margin-left: 30px;
+    margin-top: 90px;
+    color: rgb(2, 2, 100);
+    width: 93px;
+    text-decoration: underline;
+}
+
+
+
+#card2 h4:hover{
+    color: black;
+    text-decoration: none;
+}
+
+
+
+
+
+
+#card3{
+    background-color: rgb(100, 227, 100);
+}
+
+
+
+#upperpart3{
+    width: 100%;
+    height: 35%;
+    background-image: url('https://wp.sfdcdigital.com/en-in/wp-content/uploads/sites/21/2023/03/pb-hp-product-smb_icon-4.jpg?resize=768,433');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 20px 20px 0 0;
+}
+
+
+
+#upperpart3:hover{
+    /* transform: translateY(-5px); */
+    box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+
+
+
+
+
+#card3 h1{
+    margin-left: 30px;
+    margin-top: 50px;
+    font-weight: lighter;
+    font-size: x-large;
+    color: rgb(1, 1, 58);
+    width: 170px;
+}
+
+
+
+#card3 h1:hover{
+    color: lightblue;
+}
+
+
+
+
+#card3 p{
+    margin-left: 30px;
+    margin-top: 10px;
+}
+
+
+
+
+#card3 h4{
+    margin-left: 30px;
+    margin-top: 90px;
+    color: rgb(2, 2, 100);
+    width: 93px;
+    text-decoration: underline;
+}
+
+
+
+#card3 h4:hover{
+    color: black;
+    text-decoration: none;
+}
+
+
+
+
